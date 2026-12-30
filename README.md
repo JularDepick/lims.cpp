@@ -52,4 +52,5 @@ Copyright &copy; 2026 JularDepick
 
 ## 相关链接
 
+- 本项目使用了该仓库的功能库支持: https://github.com/nlohmann/json/
 - 本项目借鉴了该仓库的交互设计和功能细节: https://github.com/JularDepick/UAV_MAS/
